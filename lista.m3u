@@ -1,0 +1,59 @@
+#EXTM3U
+
+📺 TV ABERTA
+
+#EXTINF:-1 tvg-logo=““, Globo COLOQUE_AQUI_O_LINK_DO_CANAL
+
+#EXTINF:-1 tvg-logo=““, SBT COLOQUE_AQUI_O_LINK_DO_CANAL
+
+#EXTINF:-1 tvg-logo=““, Record COLOQUE_AQUI_O_LINK_DO_CANAL
+
+#EXTINF:-1 tvg-logo=““, Band COLOQUE_AQUI_O_LINK_DO_CANAL
+
+🎬 FILMES
+
+#EXTINF:-1 tvg-logo=““, Canal de Filmes 1 COLOQUE_AQUI_O_LINK
+
+#EXTINF:-1 tvg-logo=““, Canal de Filmes 2 COLOQUE_AQUI_O_LINK
+
+📺 SÉRIES
+
+#EXTINF:-1 tvg-logo=““, Canal de Séries 1 COLOQUE_AQUI_O_LINK
+
+#EXTINF:-1 tvg-logo=““, Canal de Séries 2 COLOQUE_AQUI_O_LINK
+
+⚽ ESPORTES
+
+#EXTINF:-1 tvg-logo=““, Esportes 1 COLOQUE_AQUI_O_LINK
+
+#EXTINF:-1 tvg-logo=““, Esportes 2 COLOQUE_AQUI_O_LINK
+
+👧👦 INFANTIL
+
+#EXTINF:-1 tvg-logo=““, Infantil 1 COLOQUE_AQUI_O_LINK
+
+#EXTINF:-1 tvg-logo=““, Infantil 2 COLOQUE_AQUI_O_LINK
+
+🌍 INTERNACIONAIS
+
+#EXTINF:-1 tvg-logo=““, Canal Internacional 1 COLOQUE_AQUI_O_LINK
+
+#EXTINF:-1 tvg-logo=““, Canal Internacional 2 COLOQUE_AQUI_O_LINK
+
+🎵 MÚSICA
+
+#EXTINF:-1 tvg-logo=““, Música 1 COLOQUE_AQUI_O_LINK
+
+#EXTINF:-1 tvg-logo=““, Música 2 COLOQUE_AQUI_O_LINK
+
+📡 DOCUMENTÁRIOS
+
+#EXTINF:-1 tvg-logo=““, Documentários 1 COLOQUE_AQUI_O_LINK
+
+#EXTINF:-1 tvg-logo=““, Documentários 2 COLOQUE_AQUI_O_LINK
+
+⭐ OUTROS
+
+#EXTINF:-1 tvg-logo=““, Canal Extra 1 COLOQUE_AQUI_O_LINK
+
+#EXTINF:-1 tvg-logo=““, Canal Extra 2 COLOQUE_AQUI_O_LINK
